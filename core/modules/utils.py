@@ -1,0 +1,4 @@
+
+
+class ByteIncompleteError(Exception):
+    pass
